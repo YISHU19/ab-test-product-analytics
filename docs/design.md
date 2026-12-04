@@ -30,8 +30,6 @@ For each: H0 is that the conversion rate is the same as the control. H1 is that 
 | Significance level | 0.05 overall, 0.025 per comparison (Bonferroni, two tests) | I am running two tests, so each gets half of the 0.05 budget to keep the family-wise false positive rate at 0.05. |
 | Bayesian view | Beta(1,1) flat prior | Simple, and with about 21,000 customers per arm the prior has almost no influence. |
 
-(Reasons above are a first draft. Reword them in your own words before publishing.)
-
 ## Decision rule (per email version)
 
 - Send it: conversion is higher than control with p < 0.025, and spend per customer is not lower than control.

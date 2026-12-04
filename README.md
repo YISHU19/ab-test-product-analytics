@@ -33,17 +33,9 @@ I first chose the Cookie Cats mobile game test, but it needs a Kaggle login. I s
 | Significance level | 0.05 overall, 0.025 per comparison (Bonferroni) | Two comparisons share the 0.05 false positive budget. |
 | Bayesian view | Beta(1,1) flat prior | Simple, and with 21,000 per group the prior has almost no influence. |
 
-(Reasons are a first draft. I will reword them.)
-
 ## Key findings
 
-Notes only. I will write these in my own words.
-
-- Men's email: conversion 1.25% vs 0.57% control, lift +0.68 pp (adjusted interval 0.47 to 0.89 pp), p about 1.5e-13.
-- Women's email: 0.88% vs 0.57%, lift +0.31 pp (interval 0.13 to 0.50 pp), p = 0.00016. Bayesian chance the lift beats 0.3 pp is only 55%.
-- Power: 14,989 per group were needed for 80% power at a 0.3 pp lift; each group had at least 21,306 (92% power). Smallest lift detectable with 80% power: about 0.25 pp.
-- SRM check passed (p = 0.90) and customer fields were balanced across groups (p between 0.36 and 0.93).
-- Segments: 30 tests, 22 with raw p below 0.05, 10 after Holm correction. Only the women's email by new vs existing customer interaction held up (Holm p = 0.010).
+TODO: write this in my own words.
 
 ## Charts
 
@@ -95,12 +87,7 @@ Experiment design and pre-specified decision rules, sample ratio mismatch and ra
 
 ## What I'd do next
 
-Notes only. I will write these in my own words.
-
-- Re-run with a longer follow-up window to see if the lift lasts.
-- Add cost per email to turn the lift into expected profit.
-- Run a planned test of men's vs women's email with its own sample size.
-- Test the new vs existing customer difference for the women's email in a fresh experiment.
+TODO: write this in my own words.
 
 ## References
 
