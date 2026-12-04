@@ -39,7 +39,7 @@ I first chose the Cookie Cats mobile game test, but it needs a Kaggle login. I s
 - The men's result is clear. Its interval (0.47 to 0.89 points) sits well above my 0.3 point target. The women's result is less certain. Its interval (0.13 to 0.50 points) straddles the target, and the Bayesian chance that the lift beats 0.3 points is only about 55%.
 - The test was large enough. I needed about 14,989 customers per group for 80% power and each group had at least 21,306. The group sizes and customer fields also checked out, so I trust the randomisation.
 - The gain came from more buyers, not bigger orders. Average spend among buyers was about the same in every group. Spend per customer rose by $0.77 for the men's email and $0.42 for the women's email.
-- Segments need care. Of 30 segment tests, 22 looked significant until I corrected for multiple tests, which left 10. Only the women's email difference between new and existing customers was a real difference in effect (Holm p = 0.010), and I would want to confirm it in a new test.
+- Segments need care. Of 34 segment tests, 25 looked significant until I corrected for multiple tests, which left 13. Only the women's email difference between new and existing customers was a real difference in effect (Holm p = 0.010), and I would want to confirm it in a new test.
 
 ## Charts
 

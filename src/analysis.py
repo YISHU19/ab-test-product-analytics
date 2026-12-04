@@ -173,8 +173,9 @@ def compare_secondary(df, arm):
 def segment_checks(df):
     """Conversion lift inside each customer segment, for each email arm."""
     rows = []
-    # TODO 1 (mine): add a recency check, e.g. recent buyers (recency <= 3) vs the rest.
-    for col in ["newbie", "channel", "zip_code", "history_segment"]:
+    # recency is months since last purchase, so 1 to 3 means a recent buyer
+    df = df.assign(recency_group=np.where(df.recency <= 3, "recent (1-3)", "older (4-12)"))
+    for col in ["newbie", "channel", "zip_code", "history_segment", "recency_group"]:
         for level in sorted(df[col].unique()):
             for arm in ARMS:
                 sub = df[df[col] == level]

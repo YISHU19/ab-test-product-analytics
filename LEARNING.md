@@ -12,7 +12,7 @@ Plain-English notes so I can explain every step. All numbers come from `results/
 
 4. Main analysis. For each email against control I computed: conversion rates with 95% Wilson intervals, a two-proportion z-test, the absolute lift (difference in percentage points) and relative lift (difference divided by the control rate), a bootstrap interval, and a Bayesian probability that the email beats control.
 
-5. Segment checks. I split by new vs existing customer, channel, region and past spend, giving 30 tests. With 30 tests at 0.05 you expect about 1.5 false alarms even if nothing is going on, so I applied the Holm correction. I also ran interaction tests, which ask directly whether the effect differs between segments.
+5. Segment checks. I split by new vs existing customer, channel, region, past spend and recency (recent buyers against older ones), giving 34 tests. With 34 tests at 0.05 you expect about 1.7 false alarms even if nothing is going on, so I applied the Holm correction. I also ran interaction tests, which ask directly whether the effect differs between segments.
 
 6. Recommendation. I applied the pre-written rule: send an email if conversion is higher with p below 0.025 and spend per customer is not lower. Both emails pass.
 
@@ -47,7 +47,7 @@ Plain-English notes so I can explain every step. All numbers come from `results/
 
 8. Why did you run a bootstrap as well as a z-test? As a check that the answer does not depend on the normal approximation. The bootstrap intervals (men's 0.47 to 0.88, women's 0.13 to 0.49 points) matched the formula intervals closely.
 
-9. What about the segment results? I ran 30 segment tests. 22 were significant at 0.05 before correction, but 10 after Holm, and most of those only reflect the overall effect being present in the segment. The right question is whether the effect differs between segments. The interaction tests say it did only for the women's email by new vs existing customer (Holm p = 0.010), and I would want to confirm that in a new test before acting on it.
+9. What about the segment results? I ran 34 segment tests. 25 were significant at 0.05 before correction, but 13 after Holm, and most of those only reflect the overall effect being present in the segment. The right question is whether the effect differs between segments. The interaction tests say it did only for the women's email by new vs existing customer (Holm p = 0.010), and I would want to confirm that in a new test before acting on it.
 
 10. What are the limitations? No customer id, so no duplicate check. Two weeks of follow-up. Only people who bought in the past year. Revenue not profit, no email cost or unsubscribe data. The men's vs women's comparison was not planned. And it is a 2008 dataset, so it says nothing about a real business today.
 
