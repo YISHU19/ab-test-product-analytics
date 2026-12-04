@@ -27,7 +27,7 @@ ALPHA_FAMILY = 0.05
 ALPHA = ALPHA_FAMILY / len(ARMS)   # Bonferroni: two comparisons, 0.025 each
 MDE = 0.003                        # 0.3 percentage points, set before the analysis
 N_BOOT = 5000
-SEED = 42
+SEED = 42  # TODO 3 (mine): rerun with two other seeds and check the bootstrap intervals barely move
 rng = np.random.default_rng(SEED)
 
 # Colour-blind safe: grey for control, blue and orange for the two emails
