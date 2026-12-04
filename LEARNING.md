@@ -45,7 +45,7 @@ Plain-English notes so I can explain every step. All numbers come from `results/
 
 7. What is SRM and did you have it? SRM means the group sizes do not match the planned split more than chance allows, which usually points to a bug. My chi-square test gave p = 0.90, so no problem.
 
-8. Why did you run a bootstrap as well as a z-test? As a check that the answer does not depend on the normal approximation. The bootstrap intervals (men's 0.47 to 0.88, women's 0.13 to 0.49 points) matched the formula intervals closely.
+8. Why did you run a bootstrap as well as a z-test? As a check that the answer does not depend on the normal approximation. The bootstrap intervals (men's 0.47 to 0.88, women's 0.13 to 0.49 points) matched the formula intervals closely. I also reran the bootstrap with two other random seeds (1 and 2): the interval ends moved by less than 0.01 percentage points (men's lower end 0.474 to 0.479, upper end 0.882 to 0.887; women's lower end 0.124 to 0.133, upper end 0.494 every time).
 
 9. What about the segment results? I ran 34 segment tests. 25 were significant at 0.05 before correction, but 13 after Holm, and most of those only reflect the overall effect being present in the segment. The right question is whether the effect differs between segments. The interaction tests say it did only for the women's email by new vs existing customer (Holm p = 0.010), and I would want to confirm that in a new test before acting on it.
 

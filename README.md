@@ -20,7 +20,7 @@ I first chose the Cookie Cats mobile game test, but it needs a Kaggle login. I s
 1. Design first: hypotheses, primary metric (conversion), secondary metrics (visit rate, spend per customer) and a decision rule, written before the analysis.
 2. Data checks: missing values, sample ratio mismatch (chi-square against an equal three-way split), and balance of customer fields across groups.
 3. Power analysis for a 0.3 percentage point lift, and the smallest lift this test could detect.
-4. Two comparisons against control, each with a two-proportion z-test, a confidence interval for the difference, absolute and relative lift, a bootstrap check [2] and a Bayesian comparison with a flat Beta(1,1) prior.
+4. Two comparisons against control, each with a two-proportion z-test, a confidence interval for the difference, absolute and relative lift, a bootstrap check [2] and a Bayesian comparison with a flat Beta(1,1) prior. Rerunning the bootstrap with two other seeds moved the interval ends by less than 0.01 percentage points.
 5. Segment checks with a Holm correction [3] for the many tests, plus interaction tests for whether the effect really differs between segments.
 6. Recommendation and a one-page stakeholder summary in [REPORT.md](REPORT.md).
 
