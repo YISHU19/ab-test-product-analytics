@@ -12,7 +12,11 @@ Send both emails to the wider customer base, with the men's email as the priorit
 
 ## Key findings
 
-TODO: write this in my own words.
+- The men's email works clearly. 1.25% of customers bought, against 0.57% with no email. That is +0.68 percentage points, with a likely range of 0.47 to 0.89. A gap this large would be extremely unlikely if the email did nothing.
+- The women's email also works, but by less and with more doubt. 0.88% bought, which is +0.31 points, with a likely range of 0.13 to 0.50. It is better than no email, but I cannot say it clears my 0.3 point target.
+- The extra revenue comes from more buyers, not bigger orders. Average spend per customer was $0.65 with no email, and rose by $0.77 (men's) and $0.42 (women's). The average order among buyers stayed at about $114 to $122.
+- The men's email beat the women's email (p = 0.0002). I did not plan this comparison, so it is a lead for a future test, not a firm result.
+- The women's email worked mainly on first-time buyers (+0.5 points, against about +0.1 for repeat buyers). It is the only segment difference that survives the correction for running many tests.
 
 ## Charts
 

@@ -35,7 +35,11 @@ I first chose the Cookie Cats mobile game test, but it needs a Kaggle login. I s
 
 ## Key findings
 
-TODO: write this in my own words.
+- Both emails increased purchases. The men's email lifted conversion from 0.57% to 1.25% (+0.68 percentage points, more than double). The women's email lifted it to 0.88% (+0.31 points, about 54% higher).
+- The men's result is clear. Its interval (0.47 to 0.89 points) sits well above my 0.3 point target. The women's result is less certain. Its interval (0.13 to 0.50 points) straddles the target, and the Bayesian chance that the lift beats 0.3 points is only about 55%.
+- The test was large enough. I needed about 14,989 customers per group for 80% power and each group had at least 21,306. The group sizes and customer fields also checked out, so I trust the randomisation.
+- The gain came from more buyers, not bigger orders. Average spend among buyers was about the same in every group. Spend per customer rose by $0.77 for the men's email and $0.42 for the women's email.
+- Segments need care. Of 30 segment tests, 22 looked significant until I corrected for multiple tests, which left 10. Only the women's email difference between new and existing customers was a real difference in effect (Holm p = 0.010), and I would want to confirm it in a new test.
 
 ## Charts
 
@@ -87,7 +91,10 @@ Experiment design and pre-specified decision rules, sample ratio mismatch and ra
 
 ## What I'd do next
 
-TODO: write this in my own words.
+- Extend the follow-up window beyond two weeks to see whether the lift lasts or whether customers just bought sooner.
+- Add the cost of sending each email so I can turn the lift into expected profit, which is what the retailer needs.
+- Run a planned, properly sized test of men's against women's email, since my comparison here was an afterthought.
+- Re-test the new versus existing customer difference for the women's email in a fresh experiment before acting on it.
 
 ## References
 
