@@ -46,6 +46,7 @@ I first chose the Cookie Cats mobile game test, but it needs a Kaggle login. I s
 ![Conversion by group](figures/fig1_conversion_by_arm.png)
 ![Bootstrap lift](figures/fig2_bootstrap_lift.png)
 ![Segment lifts](figures/fig3_segment_lifts.png)
+![Spend per customer](figures/fig4_spend_by_arm.png)
 
 ## How to run it
 

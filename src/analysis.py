@@ -281,7 +281,27 @@ def make_figures(df, res, seg):
     fig.savefig(os.path.join(ROOT, "figures", "fig3_segment_lifts.png"), dpi=150)
     plt.close(fig)
 
-    # TODO 2 (mine): add a chart of spend per customer by arm (same style as figure 1).
+    # Figure 4: spend per customer by arm. Spend is mostly zeros, so the
+    # intervals come from a bootstrap, using its own generator so the other
+    # results are not affected.
+    boot_rng = np.random.default_rng(SEED)
+    fig, ax = plt.subplots(figsize=(6, 4))
+    for i, arm in enumerate(arms):
+        spend = df.loc[df.segment == arm, "spend"].values
+        means = [boot_rng.choice(spend, len(spend)).mean() for _ in range(2000)]
+        lo, hi = np.percentile(means, [2.5, 97.5])
+        ax.bar(i, spend.mean(), color=COLOURS[arm], width=0.55)
+        ax.errorbar(i, spend.mean(), yerr=[[spend.mean() - lo], [hi - spend.mean()]],
+                    color="black", capsize=4, lw=1)
+        ax.text(i, hi + 0.04, f"${spend.mean():.2f}", ha="center", va="bottom")
+    ax.set_ylim(0, 1.9)
+    ax.set_xticks(range(3))
+    ax.set_xticklabels(["No email\n(control)", "Mens email", "Womens email"])
+    ax.set_ylabel("Average spend per customer ($)")
+    ax.set_title("Spend per customer by group (bootstrap 95% intervals)")
+    fig.tight_layout()
+    fig.savefig(os.path.join(ROOT, "figures", "fig4_spend_by_arm.png"), dpi=150)
+    plt.close(fig)
 
 
 def main():
